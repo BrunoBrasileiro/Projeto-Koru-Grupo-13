@@ -1,0 +1,13 @@
+Verificação,Resultado
+Produtos_IDs_unicos,True
+Produtos_nulos,"{'SKU': 0, 'Produto': 0, 'Marca': 0, 'Tipo do Produto': 0, 'Preço Unitario': 0, 'Custo Unitario': 0, 'Observação': 291}"
+Lojas_IDs_unicos,True
+Lojas_nulos,"{'ID Loja': 0, 'Nome da Loja': 0, 'Quantidade Colaboradores': 0, 'Tipo': 0, 'id Localidade': 0, 'Gerente Loja': 0, 'Documento Gerente': 0}"
+Localidades_IDs_unicos,True
+Localidades_nulos,"{'ID Localidade': 0, 'País': 0, 'Continente': 0}"
+Vendas_nulos,"{'Data da Venda': 0, 'Ordem de Compra': 0, 'SKU': 0, 'ID Cliente': 0, 'Qtd Vendida': 0, 'ID Loja': 0}"
+Vendas_valores_negativos,"{'ID Cliente': 0, 'Qtd Vendida': 0, 'ID Loja': 0}"
+Devolucoes_nulos,"{'Data Devolução': 0, 'ID Loja': 0, 'SKU': 0, 'Qtd Devolvida': 0, 'Motivo Devolução': 0}"
+Devolucoes_valores_negativos,"{'ID Loja': 0, 'Qtd Devolvida': 0}"
+Entregas_nulos,"{'data_rota': 0, 'nivel': 0, 'cidade': 0, 'motorista_id': 0, 'veiculo_id': 0, 'regiao_planejada_id': 0, 'regiao_planejada': 0, 'regiao_executada_id': 0, 'regiao_executada': 0, 'rota_planejada_id': 0, 'rota_exec_id': 0, 'hora_inicio_rota': 79436, 'hora_fim_rota': 79436, 'distancia_planejada_km': 79436, 'tempo_planejado_min': 79436, 'distancia_real_km': 79436, 'paradas_planejadas': 79436, 'paradas_realizadas': 79436, 'ineficiente': 0, 'parada_exec_id': 2100, 'seq_parada': 2100, 'status_entrega': 2100, 'ts_chegada': 2100, 'ts_inicio_atendimento': 2100, 'ts_fim_atendimento': 2100, 'ts_saida': 2100, 'lat': 2100, 'lon': 2100, 'regiao_atendida_id': 2100, 'regiao_atendida': 2100, 'endereco': 2100, 'qtd_insucesso_pacote': 2100, 'qtd_tentativa_pacote': 1, 'qtd_pacotes_entregues': 2100}"
+Entregas_valores_negativos,"{'distancia_planejada_km': 0, 'tempo_planejado_min': 0, 'distancia_real_km': 0, 'paradas_planejadas': 0, 'paradas_realizadas': 0, 'parada_exec_id': 0, 'ts_saida': 79436, 'lat': 79436, 'endereco': 0, 'qtd_insucesso_pacote': 0, 'qtd_tentativa_pacote': 0, 'qtd_pacotes_entregues': 0}"
